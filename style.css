@@ -419,7 +419,7 @@ body {
 /* Value Proposition Section (Invisible Box Preserving Layout) */
 .value-prop-section {
   background-color: transparent;
-  padding: 2.75rem 0 3.75rem;
+  padding: 2rem 0 3rem;
   margin: 0;
 }
 
@@ -819,7 +819,7 @@ footer::before {
   }
 
   .value-prop-section {
-    padding: 3.5rem 0 4.75rem;
+    padding: 2rem 0 3rem;
   }
 
   .section-title {
