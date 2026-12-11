@@ -495,43 +495,9 @@ body {
   margin-bottom: 0;
 }
 
-/* Edge-to-Edge Right Wave Divider (Placed above Core Execution Scenarios) */
-.wave-divider-container-right {
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-  line-height: 0;
-  margin: 0rem 0 0.25rem;
-  display: block;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.wave-divider-right {
-  display: block;
-  width: clamp(420px, 65vw, 840px);
-  max-width: none;
-  height: auto;
-  object-fit: contain;
-  margin-left: auto;
-  margin-right: 0;
-  opacity: 0.5;
-
-  -webkit-mask-image: linear-gradient(
-    to right,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(0, 0, 0, 1) 40%
-  );
-  mask-image: linear-gradient(
-    to right,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(0, 0, 0, 1) 40%
-  );
-}
-
 /* Key Programme Deployments Section (Fixed Button + Dropdown Below) */
 .deployments-section {
-  padding: 1.5rem 0 3.5rem;
+  padding: 2rem 0 3.5rem;
   position: relative;
   z-index: 2;
 }
@@ -827,10 +793,6 @@ footer::before {
 
   .value-prop-section {
     padding: 2.5rem 0 3rem;
-  }
-
-  .wave-divider-container-right {
-    margin: 0.25rem 0 -1rem;
   }
 
   .deployments-section {
