@@ -28,19 +28,21 @@ body {
   position: relative;
 }
 
-/* Faint shadow framing the main page area on wide screens */
+/* Faint shadow framing the main page area from top to bottom on wide screens */
 @media (min-width: 1221px) {
   body::after {
     content: "";
-    position: absolute;
+    position: fixed;
     top: 0;
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
     width: var(--page-width);
-    box-shadow: 0 0 28px rgba(19, 87, 148, 0.08);
+    box-shadow:
+      12px 0 24px -12px rgba(19, 87, 148, 0.1),
+      -12px 0 24px -12px rgba(19, 87, 148, 0.1);
     pointer-events: none;
-    z-index: 5;
+    z-index: 20;
   }
 }
 
