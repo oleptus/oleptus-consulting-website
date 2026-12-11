@@ -393,20 +393,20 @@ body {
   padding-top: 1.25rem;
   border-top: 1px solid var(--border-color);
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
 }
 
 .accreditations-logos {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  justify-content: flex-end;
-  gap: 1.1rem;
+  justify-content: space-between;
+  gap: 1rem;
   width: 100%;
 }
 
 .accreditation-logo {
-  height: 22px;
+  height: 24px;
   width: auto;
   max-width: 31%;
   object-fit: contain;
@@ -454,7 +454,7 @@ body {
 
 /* Key Programme Deployments Section (Fixed Button + Dropdown Below) */
 .deployments-section {
-  padding: 1rem 0 1rem;
+  padding: 1rem 0 1.25rem;
 }
 
 .deployments-stack {
@@ -590,7 +590,7 @@ body {
   overflow: hidden;
   position: relative;
   line-height: 0;
-  margin: 0.5rem 0 1rem;
+  margin: 0.75rem 0 2.5rem;
   display: flex;
   justify-content: flex-end;
   z-index: 0;
@@ -620,7 +620,7 @@ body {
 
 /* Capabilities Section */
 .capabilities {
-  padding: 1rem 0 5rem;
+  padding: 1.5rem 0 5rem;
   position: relative;
   z-index: 2;
 }
@@ -666,7 +666,7 @@ body {
   color: var(--text-secondary);
 }
 
-/* Contact Section (Compact Executive Cards) */
+/* Contact Section (Chunkier Executive Cards at Bottom) */
 .contact-section {
   padding: 2rem 0 4.5rem;
 }
@@ -694,6 +694,11 @@ body {
     box-shadow 0.2s ease;
 }
 
+.contact-section .contact-card {
+  padding: 1.3rem 1.35rem;
+  gap: 1.05rem;
+}
+
 .contact-card:hover {
   background: var(--accent-hover);
   transform: translateY(-2px);
@@ -706,6 +711,11 @@ body {
   object-fit: contain;
   flex-shrink: 0;
   transition: transform 0.2s ease;
+}
+
+.contact-section .contact-icon {
+  width: 42px;
+  height: 42px;
 }
 
 .contact-card:hover .contact-icon {
@@ -780,7 +790,13 @@ footer::before {
     height: 165px;
   }
 
+  .accreditations-bar {
+    justify-content: flex-end;
+  }
+
   .accreditations-logos {
+    width: auto;
+    justify-content: flex-end;
     gap: 2.25rem;
   }
 
@@ -811,14 +827,14 @@ footer::before {
 
 @media (max-width: 520px) {
   .deployment-card {
-    grid-template-columns: 44px 1fr;
-    gap: 0.85rem;
-    padding: 0.85rem 2.35rem 0.85rem 1rem;
+    grid-template-columns: 46px 1fr;
+    gap: 0.95rem;
+    padding: 1.15rem 2.5rem 1.15rem 1.15rem;
   }
 
   .scenario-svg-wrap {
-    width: 44px;
-    height: 44px;
+    width: 46px;
+    height: 46px;
   }
 
   .scenario-svg {
