@@ -291,6 +291,10 @@
       </section>
     </div>
 
+    <div class="wave-divider-container-right">
+      <img src="wv1.png" alt="" class="wave-divider-right" />
+    </div>
+
     <section id="approach" class="deployments-section">
       <div class="container">
         <h2 class="section-title">Core Execution Scenarios</h2>
@@ -456,10 +460,6 @@
         </div>
       </div>
     </section>
-
-    <div class="wave-divider-container-right">
-      <img src="wv1.png" alt="" class="wave-divider-right" />
-    </div>
 
     <section id="capabilities" class="capabilities">
       <div class="container">
@@ -674,7 +674,7 @@
         }
       });
 
-      // Expandable Core Execution Scenario panels (delegated so clicks always register)
+      // Expandable Core Execution Scenario panels
       document.addEventListener("click", (e) => {
         const trigger = e.target.closest(".deployment-card");
         if (!trigger) return;
