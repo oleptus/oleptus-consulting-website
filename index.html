@@ -658,14 +658,14 @@
         }
       });
 
-      // Expandable Core Execution Scenario panels
-      document.querySelectorAll(".deployment-item").forEach((item) => {
-        const trigger = item.querySelector(".deployment-card");
+      // Expandable Core Execution Scenario panels (delegated so clicks always register)
+      document.addEventListener("click", (e) => {
+        const trigger = e.target.closest(".deployment-card");
         if (!trigger) return;
-        trigger.addEventListener("click", () => {
-          const isOpen = item.classList.toggle("is-open");
-          trigger.setAttribute("aria-expanded", String(isOpen));
-        });
+        const item = trigger.closest(".deployment-item");
+        if (!item) return;
+        const isOpen = item.classList.toggle("is-open");
+        trigger.setAttribute("aria-expanded", String(isOpen));
       });
     </script>
   </body>
