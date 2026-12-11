@@ -414,10 +414,10 @@ body {
   opacity: 0.9;
 }
 
-/* Value Proposition Section */
+/* Value Proposition Section (Invisible Box Preserving Layout) */
 .value-prop-section {
   background-color: transparent;
-  padding: 2rem 0 4rem;
+  padding: 2.75rem 0 3.75rem;
   margin: 0;
 }
 
@@ -426,8 +426,8 @@ body {
 }
 
 .value-prop-box {
-  background: rgba(255, 255, 255, 0.4);
-  border: 1px solid var(--border-color);
+  background: transparent;
+  border: 1px solid transparent;
   border-radius: 8px;
   padding: 2rem;
 }
@@ -436,7 +436,7 @@ body {
   font-size: 1.1rem;
   color: #1e293b;
   line-height: 1.7;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.35rem;
   text-align: left;
   letter-spacing: -0.01em;
 }
@@ -445,22 +445,63 @@ body {
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--accent-color);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.2rem;
 }
 
-.value-prop-text p:last-child {
+.value-prop-text p.value-prop-summary {
+  margin-bottom: 0;
+}
+
+.read-more-toggle {
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--accent-color);
+  background: none;
+  border: none;
+  padding: 0 0 0 0.25rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.read-more-toggle:hover {
+  color: var(--accent-hover);
+}
+
+.value-prop-more {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s ease;
+}
+
+.value-prop-more.is-open {
+  grid-template-rows: 1fr;
+}
+
+.value-prop-more-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.value-prop-more-inner p:first-child {
+  margin-top: 1.35rem;
+}
+
+.value-prop-more-inner p:last-child {
   margin-bottom: 0;
 }
 
 /* Key Programme Deployments Section (Fixed Button + Dropdown Below) */
 .deployments-section {
-  padding: 1rem 0 1.25rem;
+  padding: 1.5rem 0 1.25rem;
 }
 
 .deployments-stack {
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 1.1rem;
 }
 
 .deployment-item {
@@ -584,22 +625,21 @@ body {
   text-align: left;
 }
 
-/* Edge-to-Edge Right Wave Divider (Sits cleanly between Scenarios and Workstreams) */
+/* Edge-to-Edge Right Wave Divider (Tight vertical spacing between sections) */
 .wave-divider-container-right {
   width: 100%;
   overflow: hidden;
   position: relative;
   line-height: 0;
-  margin: 0.75rem 0 2.5rem;
-  display: flex;
-  justify-content: flex-end;
+  margin: 0;
+  display: block;
   z-index: 0;
   pointer-events: none;
 }
 
 .wave-divider-right {
   display: block;
-  width: min(100%, 950px);
+  width: min(100%, 760px);
   height: auto;
   object-fit: contain;
   margin-left: auto;
@@ -620,7 +660,7 @@ body {
 
 /* Capabilities Section */
 .capabilities {
-  padding: 1.5rem 0 5rem;
+  padding: 0.75rem 0 4.25rem;
   position: relative;
   z-index: 2;
 }
@@ -628,7 +668,7 @@ body {
 .section-title {
   font-size: 1.5rem;
   margin-left: 0.35rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
   border-bottom: 1px solid var(--accent-color);
   display: inline-block;
   padding-bottom: 0.5rem;
@@ -668,7 +708,7 @@ body {
 
 /* Contact Section (Chunkier Executive Cards at Bottom) */
 .contact-section {
-  padding: 2rem 0 4.5rem;
+  padding: 2rem 0 4rem;
 }
 
 .contact-grid {
@@ -774,6 +814,10 @@ footer::before {
   .value-prop-text p {
     text-align: justify;
     text-justify: inter-word;
+  }
+
+  .value-prop-section {
+    padding: 3.5rem 0 4.75rem;
   }
 
   .section-title {

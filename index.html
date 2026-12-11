@@ -255,20 +255,36 @@
                 bandwidth that internal management teams, already running the
                 day-to-day business, simply do not have the capacity to absorb.
               </p>
-              <p>
-                We bridge this execution gap. We do not act as traditional
-                management consultants who provide high-level advice from the
-                sidelines. We embed directly into your business as a dedicated,
-                senior-led delivery asset. Operating entirely outside of your
-                internal structure and company politics, we provide the
-                objective capacity needed to drive complex initiatives forward.
+              <p class="value-prop-summary">
+                We bridge this execution gap.
+                <button
+                  type="button"
+                  class="read-more-toggle"
+                  aria-expanded="false"
+                  aria-controls="value-prop-more"
+                >
+                  more&hellip;
+                </button>
               </p>
-              <p>
-                By leveraging our execution expertise, corporate boards,
-                business owners, and investment partners gain the dedicated
-                momentum required to safely de-risk change, protect ongoing
-                operations, and ensure full value realisation.
-              </p>
+
+              <div id="value-prop-more" class="value-prop-more">
+                <div class="value-prop-more-inner">
+                  <p>
+                    We do not act as traditional management consultants who provide
+                    high-level advice from the sidelines. We embed directly into
+                    your business as a dedicated, senior-led delivery asset.
+                    Operating entirely outside of your internal structure and
+                    company politics, we provide the objective capacity needed to
+                    drive complex initiatives forward.
+                  </p>
+                  <p>
+                    By leveraging our execution expertise, corporate boards,
+                    business owners, and investment partners gain the dedicated
+                    momentum required to safely de-risk change, protect ongoing
+                    operations, and ensure full value realisation.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -666,6 +682,18 @@
         if (!item) return;
         const isOpen = item.classList.toggle("is-open");
         trigger.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      // Inline "more..." toggle in value proposition copy
+      document.addEventListener("click", (e) => {
+        const toggle = e.target.closest(".read-more-toggle");
+        if (!toggle) return;
+        const section = toggle.closest(".value-prop-section");
+        const panel = section?.querySelector(".value-prop-more");
+        if (!panel) return;
+        const isExpanded = panel.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(isExpanded));
+        toggle.innerHTML = isExpanded ? "less&hellip;" : "more&hellip;";
       });
     </script>
   </body>
