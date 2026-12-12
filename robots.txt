@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oleptus.com/sitemap.xml
